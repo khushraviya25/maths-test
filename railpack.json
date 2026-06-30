@@ -1,0 +1,11 @@
+{
+  "$schema": "https://schema.railpack.com",
+  "packages": {
+    "node": "20"
+  },
+  "buildAptPackages": [
+    "python3",
+    "make",
+    "g++"
+  ]
+}
